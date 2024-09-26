@@ -15,7 +15,7 @@ In case you forgot to add minor changes to an already made commit, you can use t
 After the description of the commit is finished, press `Esc` to exit editing mode, press `Shift + :`, enter `wq` and press `Enter`. **The commit was successfully created**.
 
 ## Commit naming rules
-An example of a good commit was described above (a code snippet containing three lines). Below is a list of commit tags that are highly recommended to use when working with the repository:
+An example of a good commit was described above (a code snippet containing three lines). Below is a **list of commit tags** that are highly recommended to use when working with the repository:
 * `feat` - new feature;
 * `fix` - error correction;
 * `docs` - changes in documentation;
