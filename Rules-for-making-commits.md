@@ -17,6 +17,7 @@ After the description of the commit is finished, press `Esc` to exit editing mod
 ## Commit naming rules
 An example of a good commit was described above (a code snippet containing three lines). Below is a **list of commit tags** that are highly recommended to use when working with the repository:
 * `feat` - new feature;
+* `upgrade` - upgrade of current working code;
 * `fix` - error correction;
 * `docs` - changes in documentation;
 * `style` - changes that do not affect functionality (formatting, styles);
