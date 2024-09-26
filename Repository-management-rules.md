@@ -1,6 +1,6 @@
 ## The branch system in the repository:
-* **main** - a branch that exclusively hosts versions intended for public release. Changes to this branch are made exclusively after the code review as part of the team.
-* **develop** - a branch that hosts current but verified changes. The develop branch should accept only COMPLETED and PROVEN functionality.
+* `main` - a branch that exclusively hosts versions intended for public release. Changes to this branch are made exclusively after the code review as part of the team.
+* `develop` - a branch that hosts current but verified changes. The develop branch should accept only COMPLETED and PROVEN functionality.
 
 When implementing new functionality, correcting, refactoring, and performing operations with code from the develop branch, you must switch to the develop branch using `git switch develop` and perform the appropriate branch using the `git switch -c <branch-name>` command. The name of the new branch should look like `label/name`.
 
