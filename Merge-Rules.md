@@ -6,6 +6,8 @@ There are two options for merging: **direct** and via **Pull Request**.
 The second option can be highlighted as a priority, since all changes can be submitted for review with subsequent discussion.
 
 ## Merge commit
+If you chose the option without creating a Pull Request for the merge, then you should follow the rules for documenting the merge within the local repository (creating a merge commit). These rules are presented below.
+
 Merge commit must have a label `[M]` and display information in the header about which and where the merge was performed.
 
 **Example of a proper merge commit:**
