@@ -5,5 +5,16 @@ There are two options for merging: **direct** and via **Pull Request**.
 
 The second option can be highlighted as a priority, since all changes can be submitted for review with subsequent discussion.
 
+## Merge commit
+Merge commit must have a label `[M]` and display information in the header about which and where the merge was performed.
+
+**Example of a proper merge commit:**
+```
+[M] Merge branch 'feature/<feature-name>' info 'develop'
+# Empty string
+Full message about changes in merged branch placed here.
+```
+After the merge, the branch from which the merge was performed can be deleted.
+
 ## Main branch
 Important note: the `main` branch is protected. Important note: The `main` branch is protected. All changes that are made to this branch must be submitted **strictly through a Pull Request followed by a review**. Merges can be performed only after the changes are accepted.
