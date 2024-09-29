@@ -12,7 +12,7 @@ Merge commit must have a label `[M]` and display information in the header about
 
 **Example of a proper merge commit:**
 ```
-[M] Merge branch 'feature/<feature-name>' info 'develop'
+[M] Merge branch 'feature/<feature-name>' into 'develop' (Pull Request #<number-of-pr> optional)
 # Empty string
 Full message about changes in merged branch placed here.
 ```
