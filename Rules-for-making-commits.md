@@ -21,7 +21,7 @@ An example of a good commit was described above (a code snippet containing three
 * `fix` - error correction;
 * `docs` - changes in documentation;
 * `style` - changes that do not affect functionality (formatting, styles);
-* `refactor` - changing the code without adding functionality;
+* `refactoring` - changing the code without adding functionality;
 * `test` - adding tests;
 * `chore` - other changes (dependency updates, etc.).
 
