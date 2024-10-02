@@ -17,9 +17,9 @@ Commit title (examples below)
 Full message about changes in merged branch placed here.
 ```
 Examples of commit titles:
-- `[M] Merge branch 'feature/<feature-name>' into 'develop'`
+- `[M] Merge from 'feature/<feature-name>' into 'develop'`
 - `[M] Merge commit '7659e9ba71f9b4685f2c9a0093687918cf58f4ae' into 'main'`
-- `[M] Merge branch 'feature/<feature-name>' into 'develop' (Pull Request #<number-of-pr>)`
+- `[M] Merge from 'feature/<feature-name>' into 'develop' (Pull Request #<number-of-pr>)`
 
 After the merge, the branch from which the merge was performed can be deleted.
 
