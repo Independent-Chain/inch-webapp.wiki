@@ -6,7 +6,7 @@ When implementing new functionality, correcting, refactoring, and performing ope
 
 ## List of available labels and corresponding names:
 * `feature/<feature-name>` - a branch type designed to implement new functions in the project. For example `feature/haptic-feedback` or `feature/daily-rewards`.
-* `bugfix/<short-bug-name>` - a branch type designed to fix errors in the repository. For example `bugfix/timer-error` or `bugfix/create-user`.
+* `fix/<short-bug-name>` - a branch type designed to fix errors in the repository. For example `bugfix/timer-error` or `bugfix/create-user`.
 * `refactoring/<place-name>` - a branch engine designed for refactoring and code cleanup. The branch name must contain the directory (part) of the application that is being refactored. For example `refactoring/home-page` or `refactoring/*.scss`.
 * `upgrade/<feature-name>` - a branch type designed to improve existing functionality (namely, improvement, not refactoring). For example `upgrade/localization` or `upgrade/tasks`.
 * `chore/<event-name>` - a branch type intended for making changes unrelated to the main code base of the repository. For example `chore/documentation` or `chore/add-comments`.
