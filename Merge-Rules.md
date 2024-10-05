@@ -24,4 +24,4 @@ Examples of commit titles:
 After the merge, the branch from which the merge was performed can be deleted.
 
 ## Main branch
-Important note: the `main` branch is protected. Important note: The `main` branch is protected. All changes that are made to this branch must be submitted **strictly through a Pull Request followed by a review**. Merges can be performed only after the changes are accepted.
+Important note: the `main` branch is protected. All changes that are made to this branch must be submitted **strictly through a Pull Request followed by a review**. Merges can be performed only after the changes are accepted.
