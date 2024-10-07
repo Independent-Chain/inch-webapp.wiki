@@ -6,7 +6,7 @@ Commit is a bundle of changes united by a single semantic load and idea. A good 
 In case you forgot to add minor changes to an already made commit, you can use the command `git commit --amend`. This will allow you not to create a new commit, but to add the changes you made to the previous one.
 
 ## Creating a commit
-Для того, чтобы создать полноценный коммит рекомендуется использовать команду `git commit -m` without `"<your-message>"`. After this command, the commit text editor opens. Press `I` key for start edit. In this window, the **first line** is a brief description of the commit. The **second line** is omitted for separation. On the **third line**, a detailed description of the commit begins (if necessary).
+In order to create a full-fledged commit, it is recommended to use the command `git commit -m` without `"<your-message>"`. After this command, the commit text editor opens. Press `I` key for start edit. In this window, the **first line** is a brief description of the commit. The **second line** is omitted for separation. On the **third line**, a detailed description of the commit begins (if necessary).
 ```
 1. [commit-tag] short description
 2. # Empty string
