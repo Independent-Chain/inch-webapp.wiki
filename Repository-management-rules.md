@@ -9,4 +9,5 @@ When implementing new functionality, correcting, refactoring, and performing ope
 * `fix/<short-bug-name>` - a branch type designed to fix errors in the repository. For example `fix/timer-error` or `fix/create-user`.
 * `refactoring/<place-name>` - a branch engine designed for refactoring and code cleanup. The branch name must contain the directory (part) of the application that is being refactored. For example `refactoring/home-page` or `refactoring/*.scss`.
 * `upgrade/<feature-name>` - a branch type designed to improve existing functionality (namely, improvement, not refactoring). For example `upgrade/localization` or `upgrade/tasks`.
+* `style/<feature-name>` - a branch type designed to change the visual component (UI). For example `style/profile` or `style/haeder`.
 * `chore/<event-name>` - a branch type intended for making changes unrelated to the main code base of the repository. For example `chore/documentation` or `chore/add-comments`.
